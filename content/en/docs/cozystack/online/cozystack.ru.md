@@ -13,8 +13,8 @@ description: "Документация Katamarina на cozystack.ru"
 
 | Документ        | Ссылка                                            |
 |-----------------|---------------------------------------------------|
-| Введение        | https://cozystack.ru/docs/v1.6/introduction/      |
-| Установка       | https://cozystack.ru/docs/v1.6/install/           |
-| Эксплуатация    | https://cozystack.ru/docs/v1.6/operations/        |
-| Разработка      | https://cozystack.ru/docs/v1.6/development/       |
-| API             | https://cozystack.ru/docs/v1.6/cozystack-api/     |
+| Введение        | https://cozystack.ru/docs/introduction/      |
+| Установка       | https://cozystack.ru/docs/install/           |
+| Эксплуатация    | https://cozystack.ru/docs/operations/        |
+| Разработка      | https://cozystack.ru/docs/development/       |
+| API             | https://cozystack.ru/docs/cozystack-api/     |

@@ -1,7 +1,13 @@
-<?xml version="1.0" encoding="utf-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" height="640" viewBox="0 0 640 640" width="640">
-  <g fill="#ff5000">
-    <rect height="508" width="96.5" x="137.5" y="68"/>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="150" height="150" viewBox="0 0 150 150">
+  <defs>
+    <style>
+      .logo-fill { fill: #ff5000; }
+    </style>
+  </defs>
+  <g class="logo-fill" transform="scale(0.234375)">
+    <rect x="137.5" y="68" width="96.5" height="508"/>
     <path d="M413.5 68H520L361.5 322.5 519 576H413.5L263 322.5Z"/>
     <circle cx="475.5" cy="322.5" r="44"/>
   </g>

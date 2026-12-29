@@ -8,4 +8,4 @@ description: "Сборник руководствю"
 
 | Документ                                                          | Ссылка                                                   |
 |-------------------------------------------------------------------|----------------------------------------------------------|
-| Сборник руководств по Katamarina Cozystack | https://katamarina.ru/pdf/Katamarina_Cozystack_Guide.pdf |
+| Сборник руководств по Katamarina Cozystack | https://katamarina.ru/pdf/Katamarina_Cozystack_v1.8.pdf |

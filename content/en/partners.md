@@ -9,8 +9,10 @@ weight: 50
 ### Технологические партнеры
 | Продукт | Ссылка | Описание |
 | ------------ | ------- | ------------------ |
-|Альт Оркестрация| [Сайт](https://www.basealt.ru/alt-orchestra) | Базовая российская  неизменяемая  ОС, совместимая с Katamarina |
-|РЕД ОС| [Сайт](https://redos.red-soft.ru/) | Базовая российская ОС, совместимая с Katamarina |
+|Альт СП и Альт Оркестрация| [Сайт](https://www.basealt.ru/alt-orchestra) | Базовая российская неизменяемая  ОС, совместимая с Katamarina Cozystack|
+|РЕД ОС| [Сайт](https://redos.red-soft.ru/) | Базовая российская ОС, совместимая с Katamarina Cozystack|
+|Astra Linux| [Сайт](https://astralinux.ru/) | Базовая российская ОС, совместимая с Katamarina Cozystack|
+|Роса Линукс| [Сайт](https://rosa.ru/) | Базовая российская ОС, совместимая с Katamarina Cozystack|
 |PostgreSQL| [Сайт](https://www.postgresql.org/) | СУБД, совместимая для развертывания в PaaS с Katamarina |
 |MariaDB| [Сайт](https://mariadb.org/) | СУБД, совместимая для развертывания в PaaS с Katamarina |
 
